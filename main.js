@@ -11,24 +11,49 @@ const portfolioModals = document.querySelectorAll(".portfolio-model");
 const imgCards = document.querySelectorAll(".img-card");
 const portfolioCloseBtns = document.querySelectorAll(".portfolio-close-btn");
 
-const portfolioModal = function (modalClick) {
+const openModal = function (modalClick) {
   if (portfolioModals[modalClick]) {
     portfolioModals[modalClick].classList.add("active");
+    document.body.classList.add("modal-open");
+    const content = portfolioModals[modalClick].querySelector(".portfolio-model-content");
+    if (content) {
+      content.scrollTop = 0;
+    }
   }
+};
+
+const closeModal = function () {
+  portfolioModals.forEach((modal) => {
+    modal.classList.remove("active");
+  });
+  document.body.classList.remove("modal-open");
 };
 
 imgCards.forEach((imgCard, i) => {
   imgCard.addEventListener("click", () => {
-    portfolioModal(i);
+    openModal(i);
   });
 });
 
 portfolioCloseBtns.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    portfolioModals.forEach((modal) => {
-      modal.classList.remove("active");
-    });
+  btn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    closeModal();
   });
+});
+
+portfolioModals.forEach((modal) => {
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) {
+      closeModal();
+    }
+  });
+});
+
+window.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    closeModal();
+  }
 });
 
 // Dark / Light Theme

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
-    <link href="style.css" rel="stylesheet">
+    <link href="style.css?v=2" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
 
@@ -63,7 +63,7 @@
                         <h4>A Junior Full Stack Developer</h4>
                        <p>I’m a passionate Frontend Developer and a fresher with strong skills in React, JavaScript, HTML, and CSS. I also have a good understanding of Python and SQL, which helps me work effectively with both frontend and backend concepts. I’m eager to start my professional journey and build responsive, user-friendly web applications.</p>
 
-                        <a href="/resume/GokulJ_Pythonfullstackdeveloper.pdf" class="btn">Download CV <i class="fas fa-download"></i></a>
+                        <a href="resume/GokulJ_Pythonfullstackdeveloper.pdf" download="GokulJ_Resume.pdf" class="btn">Download CV <i class="fas fa-download"></i></a>
                     </div>
                 </div>
             </div>
@@ -167,59 +167,217 @@
             <h2 class="section-title-02">Projects</h2>
             <div class="content">
                 <div class="projects-list">
-                    <div class="img-card-container">
+                <div class="img-card-container">
                     <div class="img-card">
+                        <img src="./assets/images/image.png" alt="AI-Driven Legal Document Analysis">
                         <div class="overlay"></div>
                         <div class="info">
-                            <h3>Portfolio</h3>
-                            <span>Created using Html, Css, Javascript</span>
+                            <h3>AI-Driven Legal Document Analysis</h3>
+                            <span>Python, Gemini 1.5, BART, PGVector</span>
                         </div>
-                        <img src="./assets/images/portfolio.png" alt="Portfolio">
                     </div>
                     <div class="portfolio-model flex-center">
                         <div class="portfolio-model-body">
-                            <i class="fas fa-times portfolio-close-btn"></i>
-                            <h3>Portfolio</h3>
-                            <img src="./assets/images/portfolio.png" alt="Portfolio">
-                            <p>This portfolio represents my journey as a fresher Python full stack developer. It is fully responsive and built using modern web technologies to ensure a smooth experience across all devices. The design features a day and night theme toggle for a more personalized viewing experience. Through this project, I strengthened my skills in both frontend and backend development, explored clean UI design practices, and learned to build user-friendly, scalable, and efficient web applications.</p>
+                            <div class="portfolio-model-header">
+                                <h3>AI-Driven Legal Document Analysis</h3>
+                                <i class="fas fa-times portfolio-close-btn"></i>
+                            </div>
+                            <div class="portfolio-model-content">
+                                <img src="./assets/images/image.png" alt="AI-Driven Legal Document Analysis">
+                                <p>Developed an AI-powered legal document analysis system that helps users review legal documents such as FIRs and affidavits. The system analyzes uploaded documents, extracts relevant information, classifies legal content, and provides AI-generated suggestions to help users understand potential legal issues. Integrated Gemini 1.5 for intelligent document analysis and BART zero-shot classification for categorizing legal content. Used PGVector for vector-based document retrieval and built an AI legal assistant called JurisMate for interactive question answering.</p>
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>FIR and affidavit document analysis</li>
+                                    <li>AI-based legal content classification</li>
+                                    <li>Legal issue identification and suggestions</li>
+                                    <li>Document-based question answering</li>
+                                    <li>Vector-based document search</li>
+                                    <li>AI legal assistant using JurisMate</li>
+                                </ul>
+                                <h4>Technologies:</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">Gemini 1.5</span>
+                                    <span class="tech-tag">BART</span>
+                                    <span class="tech-tag">PGVector</span>
+                                    <span class="tech-tag">NLP</span>
+                                    <span class="tech-tag">AI/ML</span>
+                                    <span class="tech-tag">Vector Search</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
                 <div class="img-card-container">
                     <div class="img-card">
+                        <img src="./assets/images/Foodrush.png" alt="Food Ordering Website">
                         <div class="overlay"></div>
                         <div class="info">
-                            <h3>Food Ordering website</h3>
-                            <span>Created using React</span>
+                            <h3>Food Ordering Website</h3>
+                            <span>React.js, JavaScript, Tailwind CSS</span>
                         </div>
-                        <img src="./assets/images/Foodrush.png" alt="Foodrush">
                     </div>
                     <div class="portfolio-model flex-center">
                         <div class="portfolio-model-body">
-                            <i class="fas fa-times portfolio-close-btn"></i>
-                            <h3>Foodrush - Food Ordering Website</h3>
-                            <img src="./assets/images/Foodrush.png" alt="Foodrush">
-                            <p>Foodrush is a responsive food ordering website developed using React and TypeScript. The project includes separate views for customers and hotel users, allowing customers to browse and order food items while hotels can manage their menus and orders. It focuses on providing a smooth and interactive user experience with a clean interface and efficient data handling. This project helped me strengthen my frontend development skills and understand real-world web application flow.</p>
-
+                            <div class="portfolio-model-header">
+                                <h3>Food Ordering Website</h3>
+                                <i class="fas fa-times portfolio-close-btn"></i>
+                            </div>
+                            <div class="portfolio-model-content">
+                                <img src="./assets/images/Foodrush.png" alt="Food Ordering Website">
+                                <p>Developed a responsive food ordering web application that allows users to explore food items, search and filter products, view product details, and manage their shopping cart. Designed an intuitive and modern React-based interface with reusable components to provide a smooth ordering experience across desktop and mobile devices.</p>
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Food/product listing</li>
+                                    <li>Search and filtering</li>
+                                    <li>Product details</li>
+                                    <li>Add/remove items from cart</li>
+                                    <li>Cart quantity management</li>
+                                    <li>Responsive UI</li>
+                                    <li>Reusable React components</li>
+                                </ul>
+                                <h4>Technologies:</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">React.js</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">HTML</span>
+                                    <span class="tech-tag">CSS</span>
+                                    <span class="tech-tag">Bootstrap/Tailwind CSS</span>
+                                </div>
+                                <a href="https://github.com/gokulj-fullstack/FoodOrderingWebsite" target="_blank" rel="noopener noreferrer" class="live-demo-btn"><i class="fab fa-github"></i> View on GitHub</a>
+                            </div>
                         </div>
                     </div>
                 </div>
                 <div class="img-card-container">
                     <div class="img-card">
+                        <img src="./assets/images/magic_box.png" alt="Magic Box E-Commerce">
                         <div class="overlay"></div>
                         <div class="info">
-                            <h3>Legal Document Analysis</h3>
-                            <span>Created using React, Vite and springboot</span>
+                            <h3>Magic Box</h3>
+                            <span>React.js, Django REST Framework, PostgreSQL</span>
                         </div>
-                        <img src="./assets/images/image.png" alt="Legal Document Analysis App">
                     </div>
                     <div class="portfolio-model flex-center">
                         <div class="portfolio-model-body">
-                            <i class="fas fa-times portfolio-close-btn"></i>
-                            <h3>Dairy Products Delivery App</h3>
-                            <img src="./assets/images/image.png" alt="Legal Document Analysis App">
-                            <p>The Legal Document Analysis project focuses on automating the extraction and interpretation of key information from complex legal files. It uses AI-powered text processing to analyze contracts, agreements, and other legal documents with speed and accuracy. The system identifies important clauses, highlights risks, and summarizes content to support efficient decision-making. Through this project, I gained practical experience in natural language processing, automation workflows, and building intelligent tools that enhance productivity in legal document review.</p>
-
+                            <div class="portfolio-model-header">
+                                <h3>Magic Box — Full-Stack E-Commerce Website</h3>
+                                <i class="fas fa-times portfolio-close-btn"></i>
+                            </div>
+                            <div class="portfolio-model-content">
+                                <img src="./assets/images/magic_box.png" alt="Magic Box E-Commerce">
+                                <p>Developed a full-stack e-commerce platform for a gift shop, allowing customers to browse and order products such as gifts, chocolates, soft toys, handbags, stationery, accessories, and customized gift items. Built a React frontend integrated with a Django REST Framework backend and PostgreSQL database. Implemented product browsing, authentication, cart management, order processing, customization requests, and WhatsApp-based order sharing.</p>
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Product catalog and categories</li>
+                                    <li>Search and product filtering</li>
+                                    <li>User authentication</li>
+                                    <li>Shopping cart & Order management</li>
+                                    <li>Customized gift requests</li>
+                                    <li>WhatsApp order sharing</li>
+                                    <li>Cloudinary image management</li>
+                                    <li>REST API integration & Responsive design</li>
+                                </ul>
+                                <h4>Technologies:</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">React.js</span>
+                                    <span class="tech-tag">Django REST Framework</span>
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">PostgreSQL</span>
+                                    <span class="tech-tag">Cloudinary</span>
+                                    <span class="tech-tag">Tailwind CSS</span>
+                                    <span class="tech-tag">REST API</span>
+                                    <span class="tech-tag">Render</span>
+                                </div>
+                                <a href="https://magic-box-1.onrender.com" target="_blank" rel="noopener noreferrer" class="live-demo-btn"><i class="fas fa-external-link-alt"></i> View Live Project</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="img-card-container">
+                    <div class="img-card">
+                        <img src="./assets/images/king_sports_club.png" alt="King Sports Club">
+                        <div class="overlay"></div>
+                        <div class="info">
+                            <h3>King Sports Club</h3>
+                            <span>React.js, Vite, Tailwind CSS, Render</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-model flex-center">
+                        <div class="portfolio-model-body">
+                            <div class="portfolio-model-header">
+                                <h3>King Sports Club — Premier Sports Hub</h3>
+                                <i class="fas fa-times portfolio-close-btn"></i>
+                            </div>
+                            <div class="portfolio-model-content">
+                                <img src="./assets/images/king_sports_club.png" alt="King Sports Club">
+                                <p>Developed a modern, responsive showcase and booking platform for King Sports Club in Padappai. The web application highlights premier sports and fitness facilities including an international-standard football turf, three dedicated badminton courts, and fully equipped AC & non-AC gym arenas. Designed with an energetic sports aesthetic, clear navigation, membership breakdowns, and direct booking/enquiry workflows.</p>
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Online session & slot booking workflow</li>
+                                    <li>Football turf & 3 badminton courts facility showcase</li>
+                                    <li>AC & Non-AC Gym and trainer highlights</li>
+                                    <li>Membership plans & arena pricing details</li>
+                                    <li>Location, contact details, and WhatsApp enquiry integration</li>
+                                    <li>Interactive arena gallery with smooth animations</li>
+                                    <li>Mobile-first responsive web design</li>
+                                </ul>
+                                <h4>Technologies:</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">React.js</span>
+                                    <span class="tech-tag">Vite</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">Tailwind CSS</span>
+                                    <span class="tech-tag">Framer Motion</span>
+                                    <span class="tech-tag">Responsive Web Design</span>
+                                    <span class="tech-tag">Render</span>
+                                </div>
+                                <a href="https://sports-club-1.onrender.com" target="_blank" rel="noopener noreferrer" class="live-demo-btn"><i class="fas fa-external-link-alt"></i> View Live Project</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="img-card-container">
+                    <div class="img-card">
+                        <img src="./assets/images/ai_pipeline.jpg" alt="AI Pipeline Generator">
+                        <div class="overlay"></div>
+                        <div class="info">
+                            <h3>AI Pipeline Generator</h3>
+                            <span>React.js, Django, REST API, GitHub API</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-model flex-center">
+                        <div class="portfolio-model-body">
+                            <div class="portfolio-model-header">
+                                <h3>AI Pipeline Generator</h3>
+                                <i class="fas fa-times portfolio-close-btn"></i>
+                            </div>
+                            <div class="portfolio-model-content">
+                                <img src="./assets/images/ai_pipeline.jpg" alt="AI Pipeline Generator">
+                                <p>Developed an AI Pipeline Generator that simplifies the process of creating AI/automation pipelines through a web-based interface. The application uses a React frontend and Django backend to allow users to define pipeline requirements and generate structured pipeline workflows. Integrated the GitHub API to connect with repositories and manage project-related information between the frontend and backend.</p>
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>AI pipeline/workflow generation</li>
+                                    <li>User-friendly pipeline creation interface</li>
+                                    <li>React frontend and Django backend integration</li>
+                                    <li>GitHub API integration</li>
+                                    <li>Frontend-backend communication through REST APIs</li>
+                                    <li>Dynamic workflow configuration</li>
+                                    <li>Structured pipeline generation</li>
+                                </ul>
+                                <h4>Technologies:</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">React.js</span>
+                                    <span class="tech-tag">Django</span>
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">REST API</span>
+                                    <span class="tech-tag">GitHub API</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">HTML</span>
+                                    <span class="tech-tag">CSS</span>
+                                </div>
+                                <a href="https://gen-auto-pipeline.vercel.app" target="_blank" rel="noopener noreferrer" class="live-demo-btn"><i class="fas fa-external-link-alt"></i> View Live Project</a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -242,7 +400,7 @@
                     </li>
                     <li>
                         <h3 class="item-title"><i class="fas fa-envelope"></i>Email Address</h3>
-                        <span><a href="mailto:oviyavishalini31@gmail.com">jgokul823@gmail.com</a></span>
+                        <span><a href="mailto:jgokul823@gmail.com">jgokul823@gmail.com</a></span>
                     </li>
                     <li>
                         <h3 class="item-title"><i class="fas fa-map-marker-alt"></i>Location</h3>
@@ -297,6 +455,6 @@
     
 
 
-    <script src="main.js"></script>
+    <script src="main.js?v=2"></script>
 </body>
 </html>
